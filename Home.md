@@ -1,6 +1,8 @@
 # Dolfin Programming Language
 A general purpose programming language.
 
+![alt](https://www.shutterstock.com/tr/image-vector/illustration-cute-dolphin-animal-isolated-2493422179?trackingId=e2591788-b96d-4c5d-b065-4b95516c29f0&listId=searchResults)
+
 ## Introduction 
 Dolfin language has the following properties:
 * Easy to read
