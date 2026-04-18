@@ -29,7 +29,6 @@ Default function behaviour is copy by value. A new copy of the function argument
 
 ```
 func add(int a, int b)  
-
     return a+b;
 end 
 
