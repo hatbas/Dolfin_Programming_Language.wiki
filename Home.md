@@ -21,12 +21,7 @@ else
 end``` 
 
 
-`if a>b then
-   b=b+1;
-else
-   b=0;
-end`
-  
+ 
 
 
 
