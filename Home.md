@@ -15,10 +15,10 @@ Dolfin language is at a level higher than C and C++. Its level is similar to Jav
 ### if statement
 
 ```
-if a>10 then 
-   b=b+1;
+if a<10 then 
+    b=b+1;
 else 
-   b=0;
+    b=0;
 end
 ``` 
 
