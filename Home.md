@@ -31,7 +31,9 @@ end
 ## Discussions and Rationales for the Dolfin Language
 
 
-
+### if statement
+* "then" word prevents parentheses around condition statement.
+* Typing "{" and "}" on an standard keyboard is hard as it requires altgr+ key combinations.
 
 
 
