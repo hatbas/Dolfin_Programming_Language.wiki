@@ -30,7 +30,20 @@ Default function behaviour is copy by value. A new copy of the function argument
 ```
 func add(int a, int b)  
 
+    return a+b;
+end 
+
 ``` 
+
+When passing large arrays to functions they are copied by default. This is a time consuming operation. So the parameter can alternatively defined as shared. In this situation the original argument passing to the function is used within the function and can be changed.
+
+```
+func sum(shared list a)  
+    return list.sum()
+end 
+
+``` 
+ 
 
 
 ## Discussions and Rationales for the Dolfin Language
