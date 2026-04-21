@@ -1,6 +1,15 @@
 # Dolfin Programming Language
 A general purpose programming language.
-
+    
+                    __   
+                   /  \              /|
+       /----------/    \----__------/ | 
+     (                                /
+ ___/    @                          <
+(_____/                               \
+ \_____________      ________---____\ |        
+               \    /                \|
+                 \ /   
 
 
 ## Introduction 
