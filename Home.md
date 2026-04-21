@@ -25,6 +25,22 @@ else
     b=0;
 end
 ``` 
+Sometimes if statements within other if statements make a ladder like view. Many if and ends within many if and ends, in this situation we use elseif keyword. 
+
+```
+if condition then 
+    statement;
+elseif  
+    statement;
+else 
+    statement;
+end
+``` 
+
+
+ 
+
+
 
 ### functions
 
