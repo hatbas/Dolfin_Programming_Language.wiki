@@ -5,11 +5,12 @@ A general purpose programming language.
 
 ## Introduction 
 Dolfin language has the following properties:
+* Easy to learn
 * Easy to read
 * Easy to write
 * Easy to understand
 * Minimizes the cognitive load of the programmer
-* Minimizes surprises.
+* Minimizes surprises. (WYSWYG: What you see is what you get.) 
 
 Dolfin language is at a level higher than C and C++. Its level is similar to Java, Python, Swift and Go. 
 
@@ -53,6 +54,12 @@ end
 ### if statement
 * "then" word prevents parentheses around condition statement.
 * Typing "{" and "}" on an standard keyboard is hard as it requires altgr+ key combinations.
+
+
+### mutable/ immutable concept 
+In Dolfin Language everything is mutable. In fact there is not a mutable or immutable concept in the language.
+All assignments are "by value". In order to make a variable constant you simply put a const keyword in front of the variable.
+For functions also Dolfin uses a "Pass by value" concept. In order to pass the reference (i.e. for large objects) you put the shared keyword in front of the variable.     
 
 
 
