@@ -90,6 +90,7 @@ For functions also Dolfin uses a "Pass by value" concept. In order to pass the r
 Dolfin strings are mutable. This is similar to string builder or string buffer concepts in other languages. 
 When you assign a string variable to another string variable the string content is simply copied. 
 This is suitable with out "least surprise" rule and WYSWYG (What You See Is What You Get) rule. 
+If you want a string not to change during the program execution you simply put a const keyword in front of string definition. 
 
    
 
