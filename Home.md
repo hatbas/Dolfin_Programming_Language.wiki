@@ -86,8 +86,12 @@ In Dolfin Language everything is mutable. In fact there is not a mutable or immu
 All assignments are "by value". In order to make a variable constant you simply put a const keyword in front of the variable.
 For functions also Dolfin uses a "Pass by value" concept. In order to pass the reference (i.e. for large objects) you put the shared keyword in front of the variable.     
 
+### strings
+Dolfin strings are mutable. This is similar to string builder or string buffer concepts in other languages. 
+When you assign a string variable to another string variable the string content is simply copied. 
+This is suitable with out "least surprise" rule and WYSWYG (What You See Is What You Get) rule. 
 
-
+   
 
 
   
