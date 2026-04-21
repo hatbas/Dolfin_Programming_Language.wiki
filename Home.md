@@ -16,6 +16,14 @@ Dolfin language is at a level higher than C and C++. Its level is similar to Jav
 
 ## The Dolfin Language Details 
 
+### assignments
+Rule: Assignments copy the value (or the content) of one variable to another variale 
+
+int a =5;
+int b=a; // b becomes 5 
+a=a+1;   // a becomes 6, b is still 5. 
+
+
 ### if statement
 Rule: if statements are typed with if-then-else-end keywords. 
 ```
