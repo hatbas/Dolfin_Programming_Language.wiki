@@ -1,16 +1,18 @@
 # Dolfin Programming Language
 A general purpose programming language.
     
-```                    
-                   / \              /|
-       .----------/   \---.__.-----/ | 
+```  
+                    _.                  
+                   / |              /|
+       .----------|   \---.__.-----/ | 
      (                               /
  ___/    @                         <
 (_____/                              \
- \_____________      ______.---.____\ |        
-               \    /                \|
-                 \ /   
-```
+ \_____________     _______.---.____\ |        
+               |   /                 \|
+                \ |   
+                 -. 
+``` 
 
 ## Introduction 
 Dolfin language has the following properties:
