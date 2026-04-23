@@ -130,7 +130,8 @@ for int i=0 while i>0 dec 1 do
 end
 ``` 
 
-Note: We did not prefer to use a notation like 0..10 as this 0..10 notation gives a lot of headaches.  
+Note 1: We do not prefer to use a notation like 0..10 as this 0..10 notation gives a lot of headaches.  
+Note 2: This kind of for loop is simply a type of while loop that has the advantage of having the index variable locally within the loop body.  
 
 
 ## Discussions and Rationales for the Dolfin Language
