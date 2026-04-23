@@ -177,6 +177,8 @@ TODO: Not ready yet.
 ### Parallel execution  
 TODO: Not ready yet.
 
+### Functional programming concepts 
+TODO: Not ready yet.
 
 ### Object oriented concepts 
 TODO: Not ready yet.
