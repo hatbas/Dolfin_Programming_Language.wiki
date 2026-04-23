@@ -186,6 +186,11 @@ TODO: Not ready yet.
 ##### Creating a object
 TODO: Not ready yet.
 
+### Command line parameters 
+TODO: Not ready yet.
+Dolfin does not have a "command line parameters passing function" in its minimum "Hello World" program. 
+However it has system defined variables that are holding command line parameters (i.e. argv and argc in C language.)  
+
 
 
 ## Discussions and Rationales for the Dolfin Language
