@@ -28,7 +28,16 @@ Dolfin language is at a level higher than C and C++. Its level is similar to Jav
 
 ## The Dolfin Language Details 
 
-### assignments
+### Data types
+TODO: Not ready yet.
+* int
+* long int
+* float
+* double
+
+
+
+### Assignments
 Rule: Assignments copy the value (or the content) of one variable to another variale 
 
 ```
