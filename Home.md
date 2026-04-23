@@ -34,6 +34,18 @@ TODO: Not ready yet.
 * long int
 * float
 * double
+* string
+* list
+
+### Logical operators 
+
+* and
+* or 
+* not
+
+### Mathematical operators 
+TODO: Not ready yet.
+
 
 
 
@@ -143,6 +155,20 @@ end
 Note 1: We do not prefer to use a notation like 0..10 as this 0..10 notation gives a lot of headaches.  
 Note 2: This kind of for loop is simply a type of while loop that has the advantage of having the index variable locally within the loop body.  
 Note 3: This for loop is a simplified version of a C language type of for loop. It does not allow complex statements in increment/decrement part hence easier to compile from the compilers's perspective and easier to understand and with less surprises from the user's perspective.  
+
+### while statement
+TODO: Not ready yet.
+
+
+### print statement
+TODO: Not ready yet.
+
+
+
+### error handling 
+TODO: Not ready yet.
+
+
 
 
 ## Discussions and Rationales for the Dolfin Language
