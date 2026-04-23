@@ -168,6 +168,16 @@ TODO: Not ready yet.
 ### error handling 
 TODO: Not ready yet.
 
+### input/output handling 
+TODO: Not ready yet.
+
+### file handling 
+TODO: Not ready yet.
+
+### Parallel execution  
+TODO: Not ready yet.
+
+
 ### Object oriented concepts 
 TODO: Not ready yet.
 
