@@ -58,7 +58,6 @@ end
 ``` 
 
 
- 
 
 
 
@@ -82,6 +81,31 @@ end
 
 ``` 
  
+
+
+### loop statement
+loop statement is an easy way of executing repetitive codes. loop statement is very easy to comprehend.
+It is very hard to create errors with loop statement. So it is suitable for beginners. 
+As loop statement is simple, it also gives best performance when executed; So it is suitable for algorithms.  
+
+In order to make constant repetitions you can use the following example. This example displays 10 stars:
+
+```
+loop 10 do  
+    displayStar();
+end 
+``` 
+
+When you omit the number of repetitions the loop statement can be used to construct an infinite loop. i.e endless loop. 
+It is like while(true) loop in C language but simpler. 
+
+loop do  
+    checkKeyboardPress();
+end 
+``` 
+
+
+
 
 
 ## Discussions and Rationales for the Dolfin Language
