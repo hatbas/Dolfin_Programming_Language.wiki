@@ -115,7 +115,22 @@ loop 10 with i do
 end 
 ``` 
 
+### for statement
+for statement is used to construct complex loops. 
 
+```
+for int i=0 while i<10 inc 2 do 
+    ....
+end
+``` 
+
+```
+for int i=0 while i>0 dec 1 do 
+    ....
+end
+``` 
+
+Note: We did not prefer to use a notation like 0..10 as this 0..10 notation gives a lot of headaches.  
 
 
 ## Discussions and Rationales for the Dolfin Language
