@@ -16,12 +16,13 @@ A general purpose programming language.
 
 ## Introduction 
 Dolfin language has the following properties:
+* Minimum surprises. (WYSWYG: What you see is what you get.) 
 * Easy to learn
 * Easy to read
 * Easy to write
 * Easy to understand
 * Minimizes the cognitive load of the programmer
-* Minimizes surprises. (WYSWYG: What you see is what you get.) 
+
 
 Dolfin language is at a level higher than C and C++. Its level is similar to Java, Python, Swift and Go. 
 
