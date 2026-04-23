@@ -111,7 +111,7 @@ When you need an index you can indicate it using "with" keyword. The index start
 
 ```
 int sum=0;
-loop 10 with i do  
+loop 10 with int i do  
     sum= sum + i;
 end 
 ``` 
