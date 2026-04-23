@@ -105,6 +105,15 @@ loop do
 end 
 ``` 
 
+When you need an index you can indicate it using "with" keyword. The index starts from "0" and ends at "Number of repetitions-1".
+
+
+```
+int sum=0;
+loop 10 with i do  
+    sum= sum + i;
+end 
+``` 
 
 
 
