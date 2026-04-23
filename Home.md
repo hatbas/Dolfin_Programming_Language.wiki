@@ -85,8 +85,8 @@ end
 
 ### loop statement
 loop statement is an easy way of executing repetitive codes. loop statement is very easy to comprehend.
-It is very hard to create errors with loop statement. So it is suitable for beginners. 
-As loop statement is simple, it also gives best performance when executed; So it is suitable for algorithms.  
+* loop statement creates less problematic and buggy code. So it is suitable for beginners. 
+* As loop statement is compiles to simpler code, it also gives best performance when executed; So it is suitable for algorithms.  
 
 In order to make constant repetitions you can use the following example. This example displays 10 stars:
 
