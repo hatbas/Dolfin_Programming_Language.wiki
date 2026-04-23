@@ -99,6 +99,7 @@ end
 When you omit the number of repetitions the loop statement can be used to construct an infinite loop. i.e endless loop. 
 It is like while(true) loop in C language but simpler. 
 
+```
 loop do  
     checkKeyboardPress();
 end 
