@@ -41,7 +41,8 @@ TODO: Not ready yet.
 Strings are mutable and they can be changed, inserted, trimmed, etc. 
 Strings in Dolfin language are similar to string builders in other languages. They are objects that hold the string and have functions to manipulate the string. They also grow in size when new characters are added or inserted 
 
-string : Unicode strings
+string : Unicode strings  
+
 ASCIIstring : ASCII strings.
 
 
