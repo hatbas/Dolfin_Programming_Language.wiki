@@ -64,7 +64,7 @@ TODO: Not ready yet.
 
 
 ### Assignments
-Rule: Assignments copy the value (or the content) of one variable to another variale 
+Rule: Assignments copy the value (or the content) of one variable to another variable 
 
 ```
 int a =5;
