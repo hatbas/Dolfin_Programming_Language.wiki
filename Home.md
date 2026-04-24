@@ -183,7 +183,20 @@ TODO: Not ready yet.
 
 
 ### print statement
-TODO: Not ready yet.
+The good old C language does the formatting within the printed string (i.e. %s, %d, %c).
+Dolfin language wants to "separate the printing task" from "the formatting task". This is called "Separation of Concerns" and brings simplicity.
+The print function only accepts string type of parameters. 
+
+```
+// Prepare the data strings
+string nameStr= "John Doe";
+string ageStr= 30.ToString();
+
+// Add the data strings to the main string and print
+print("Good Morning \(nameStr), happy birthday, your age is \(ageStr)");
+ 
+``` 
+
 
 
 
