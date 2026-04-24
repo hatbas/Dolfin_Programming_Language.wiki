@@ -183,9 +183,10 @@ TODO: Not ready yet.
 
 
 ### print statement
-The good old C language does the formatting within the printed string (i.e. %s, %d, %c).
+The good old C language does the formatting just in the printed string (i.e. using %s, %d, %c). 
+This makes some problems: Sometimes the formatting is not enough and sometimes the argument is not suitable to that kind of formatting. 
 Dolfin language wants to "separate the printing task" from "the formatting task". This is called "Separation of Concerns" and brings simplicity.
-The print function only accepts string type of parameters. 
+The print function only accepts string type of parameters. The arguments must be converted to strings and suitably formatted before printing.  
 
 ```
 // Prepare the data strings
@@ -201,8 +202,6 @@ You can also use "+" operator to connect strings before printing. Example:
 ```
 print("Good Morning \(nameStr),"+ "happy birthday,"+ "your age is \(ageStr)");
 ``` 
-
-
 
 
 
