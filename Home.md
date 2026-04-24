@@ -37,6 +37,19 @@ TODO: Not ready yet.
 * string
 * list
 
+#### Strings
+Strings are mutable and they can be changed, inserted, trimmed, etc. 
+Strings in Dolfin language are similar to string builders in other languages. They are objects that hold the string and have functions to manipulate the string. They also grow in size when new characters are added or inserted 
+
+string : Unicode strings
+ASCIIstring : ASCII strings.
+
+
+Unicode strings have getLength() function that gives the number of Graphemes (i.e. whole shapes) in the string.
+However if you want to obtain the number of bytes that this string occupies in the memory then you must use getByteArrayLength() function.
+Rarely the programmer wants to obtain the total buffer length that is reserved for this string then you must use getbufferLength() function. 
+
+
 ### Logical operators 
 
 * and
