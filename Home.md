@@ -227,6 +227,13 @@ TODO: Not ready yet.
 ### file handling 
 TODO: Not ready yet.
 
+### References 
+TODO: Not ready yet.
+
+Sometimes you do not want to copy the object but only get the reference. 
+For example outputMessage equals "Hello text screen" but you want to change outputMessage to point to "Goodbye Text screen".
+
+
 ### Parallel execution  
 TODO: Not ready yet.
 
