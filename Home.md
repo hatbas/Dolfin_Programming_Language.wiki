@@ -194,8 +194,14 @@ string ageStr= 30.ToString();
 
 // Add the data strings to the main string and print
 print("Good Morning \(nameStr), happy birthday, your age is \(ageStr)");
- 
 ``` 
+
+You can also use "+" operator to connect strings before printing. Example:
+
+```
+print("Good Morning \(nameStr),"+ "happy birthday,"+ "your age is \(ageStr)");
+``` 
+
 
 
 
