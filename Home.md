@@ -129,13 +129,35 @@ end
 
 When you need an index you can indicate it using "with" keyword. The index starts from "0" and ends at "Number of repetitions-1".
 
-
-```
+``` 
 int sum=0;
 loop 10 with int i do  
     sum= sum + i;
 end 
 ``` 
+
+When you need the index to start from a number you can initialize the index. 
+For example mathematical algorithms usually start with 1 so setting the index to 1 makes the calculations easy.:
+
+
+```
+// Calculate the sum of numbers from 1 to 100
+int sum=0;
+loop 100 with int i=1 do  
+    sum= sum + i;
+end 
+``` 
+
+
+```
+// Calculate 100 factorial 
+int factorial=1;
+loop 100 with int i=1 do  
+    factorial= factorial*i;
+end 
+``` 
+
+
 
 ### for statement
 for statement is used to construct complex loops. 
