@@ -183,7 +183,7 @@ end
 ``` 
 
 ```
-for int i=0 while i>0 dec 1 do 
+for int i=100 while i>0 dec 1 do 
     ....
 end
 ``` 
