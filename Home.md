@@ -230,9 +230,41 @@ TODO: Not ready yet.
 
 ### References 
 TODO: Not ready yet.
+Sometimes it is time consuming to change contents of a variable. 
 
-Sometimes you do not want to copy the object but only get the reference. 
-For example outputMessage equals "Hello text screen" but you want to change outputMessage to point to "Goodbye Text screen".
+For example you have a screenMessage variable and you do not want to change its content. You want it to refer to some messages when needed. 
+ 
+For example screenMessage equals "Hello text screen" but you want to change outputMessage to point to "Goodbye Text screen".
+
+In this condition you simply define the screenMessage variable as an alias variable (i.e nickname) that references real variables.  
+
+Example: 
+
+
+```
+// Prepare the data strings
+string welcomeMessage= "Welcome to Dolfin programming language example.";
+string goodbyeMessage= "Goodbye from Dolfin programming language example.";
+
+alias string screenMessage;
+
+// screenMessage refers to welcome message. 
+screenMessage = ref welcomeMessage;
+
+print(screenMessage); // Now prints welcome message 
+
+// screenMessage refers to goodbye message. 
+screenMessage = ref goodbyeMessage;
+
+print(screenMessage); // Now prints goodbye message 
+
+
+``` 
+
+
+
+
+
 
 
 ### Parallel execution  
