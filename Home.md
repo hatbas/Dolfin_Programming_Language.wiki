@@ -198,9 +198,15 @@ TODO: Not ready yet.
 
 ### print statement
 The good old C language does the formatting just in the printed string (i.e. using %s, %d, %c). 
-This makes some problems: Sometimes the formatting is not enough and sometimes the argument is not suitable to that kind of formatting. 
-Dolfin language wants to "separate the printing task" from "the formatting task". This is called "Separation of Concerns" and brings simplicity.
-The print function only accepts string type of parameters. The arguments must be converted to strings and suitably formatted before printing.  
+This makes some problems: 
+* Sometimes the formatting is not enough when you need complex formatting.
+* Sometimes you give the wrong argument and the argument is not suitable to that kind of formatting.
+ 
+Dolfin language wants to "separate the printing task" from "the formatting task". 
+
+This is called "Separation of Concerns" and brings simplicity.
+
+The arguments must be converted to strings and suitably formatted before printing. The print function only accepts string type of parameters. 
 
 ```
 // Prepare the data strings
